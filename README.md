@@ -1,6 +1,4 @@
-{
-  "TOOL_ADD_ISSUE_COMMENT_DESCRIPTION": "an alternative description",
-  "TOOL_CREATE_BRANCH_DESCRIPTION": "Create a new branch in a GitHub repository"
+"TOOL_CREATE_BRANCH_DESCRIPTION": "Create a new branch in a GitHub repository"
 }<h1 align="center">AHK NoRecoil CS2 & CSGO</h1>
 <p align="center">
     <a href="https://github.com/McDaived/NoRecoil-CS2">
