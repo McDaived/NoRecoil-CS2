@@ -1,4 +1,7 @@
-<h1 align="center">AHK NoRecoil CS2 & CSGO</h1>
+{
+  "TOOL_ADD_ISSUE_COMMENT_DESCRIPTION": "an alternative description",
+  "TOOL_CREATE_BRANCH_DESCRIPTION": "Create a new branch in a GitHub repository"
+}<h1 align="center">AHK NoRecoil CS2 & CSGO</h1>
 <p align="center">
     <a href="https://github.com/McDaived/NoRecoil-CS2">
         <img src="https://github.com/McDaived/NoRecoil-CS2/assets/18085492/87b1d566-b323-4a6d-a71c-334b76848eca" alt="Logo" width="500" height="100">
