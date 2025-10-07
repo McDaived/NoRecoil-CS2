@@ -1,4 +1,53 @@
-https://release-assets.githubusercontent.com/github-production-release-asset/35370123/e3d9d2df-66e9-405d-a770-ec35e84749cc?sp=r&sv=2018-11-09&sr=b&spr=https&se=2025-10-06T08%3A10%3A13Z&rscd=attachment%3B+filename%3Dv1.16.0.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2025-10-06T07%3A09%3A59Z&ske=2025-10-06T08%3A10%3A13Z&sks=b&skv=2018-11-09&sig=a%2F86JPesdzZMKXrRtcj4utm7d5Dg8IfwywV0XKz0FCA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc1OTczNDkwMCwibmJmIjoxNzU5NzM0NjAwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.EjPIdbsPMGYHY-lfhp0aEc8cqlpukgxKlQilyro_j-0&response-content-disposition=attachment%3B%20filename%3Dv1.16.0.zip&response-content-type=application%2Foctet-stream"TOOL_CREATE_BRANCH_DESCRIPTION": "Create a new branch in a GitHub repository"
+#include <iostream>
+#include <vector>
+#include <string>
+
+struct UpdateDetail {
+    std::string description;
+};
+
+struct Version {
+    std::string version_number;
+    std::string date;
+    std::vector<UpdateDetail> updates;
+};
+
+int main() {
+    std::vector<Version> changelog = {
+        {"v1.3", "12/08/2023", {
+            {"Fixed CS2 Downloader"},
+            {"Fixed Bug"},
+            {"Fast api download from steam"}
+        }},
+        {"v1.2", "3/08/2023", {
+            {"Add Ancient map"},
+            {"Add Anubis map"},
+            {"Fixed a case where incendiary grenades fail to detonate in water"},
+            {"Fixed an issue with round restart in the middle of weapon reloading"}
+        }},
+        {"v1.1", "30/07/2023", {
+            {"CS:2 - Version 30/07/2023"},
+            {"Overpass"},
+            {"Various bug fixes and tweaks"},
+            {"Adjustments to jumpable locations"}
+        }},
+        {"v1.0", "22/07/2023", {
+            {"CS:2 - Version 22/07/2023"},
+            {"Patch (client.dll),(Server.dll) Fix Connection"},
+            {"Various fixes to Vertigo and Overpass"}
+        }}
+    };
+
+    for (const auto& version : changelog) {
+        std::cout << version.version_number << " - | " << version.date << std::endl;
+        for (const auto& update : version.updates) {
+            std::cout << "+ " << update.description << std::endl;
+        }
+        std::cout << std::endl;
+    }
+
+    return 0;
+}https://release-assets.githubusercontent.com/github-production-release-asset/35370123/e3d9d2df-66e9-405d-a770-ec35e84749cc?sp=r&sv=2018-11-09&sr=b&spr=https&se=2025-10-06T08%3A10%3A13Z&rscd=attachment%3B+filename%3Dv1.16.0.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2025-10-06T07%3A09%3A59Z&ske=2025-10-06T08%3A10%3A13Z&sks=b&skv=2018-11-09&sig=a%2F86JPesdzZMKXrRtcj4utm7d5Dg8IfwywV0XKz0FCA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc1OTczNDkwMCwibmJmIjoxNzU5NzM0NjAwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.EjPIdbsPMGYHY-lfhp0aEc8cqlpukgxKlQilyro_j-0&response-content-disposition=attachment%3B%20filename%3Dv1.16.0.zip&response-content-type=application%2Foctet-stream"TOOL_CREATE_BRANCH_DESCRIPTION": "Create a new branch in a GitHub repository"
 }<h1 align="center">AHK NoRecoil CS2 & CSGO</h1>
 <p align="center">
     <a href="https://github.com/McDaived/NoRecoil-CS2">
